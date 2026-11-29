@@ -7,11 +7,11 @@ redis==8.1.0
 # Python 3.14 que trae la imagen base osgeo/gdal:ubuntu-small-3.13.3 — pip
 # cae a compilar pydantic-core desde fuente y falla (PyO3 0.22.6 no
 # soporta 3.14). 2.13.5 sí trae wheel cp314 (pydantic-core 2.46.5).
-pydantic==2.14.3
+pydantic==2.14.4
 pydantic-settings==2.16.3
 
 # Base de datos (para escribir resultados)
-sqlalchemy==2.1.8
+sqlalchemy==2.1.9
 # greenlet ya no es transitiva implícita de sqlalchemy desde 2.1 — ver
 # requirements.api.txt para el detalle del error que previene este pin.
 greenlet==3.5.6
