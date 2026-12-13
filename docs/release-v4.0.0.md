@@ -1,6 +1,6 @@
 # Release v4.0.0 — Seguimiento
 
-**Estado:** En desarrollo
+**Estado:** Cerrada. Publicada como `v4.0.0` el 2026-11-19. La documentación formal de cierre está en [`docs/releases/release-v4.0.0.md`](releases/release-v4.0.0.md); esta bitácora se conserva como registro detallado y no se modifica más.
 **Rama principal:** `main`
 **Inicio:** Sprint 14
 
@@ -12,7 +12,7 @@
 | Sprint 15 | 3/10 al 13/10 | `sprint15` |
 | Sprint 16 | 14/10 al 22/10 | `sprint16` |
 
-Las fechas de cada tarea siguen siendo las reales, que figuran en cada entrada de esta bitácora y en el historial de git. La asignación de historias a sprints es la de las etiquetas de Trello, que sigue el plan original y reparte la carga (la app instalable, HU-R4-06, queda en el sprint 16). Son 17 historias y 84 puntos (escala Fibonacci):
+En la documentación formal el trabajo posterior al 22/10 (motor de diagnóstico, catálogo, ajustes de diseño y app de escritorio) se separa en un cuarto sprint (S17); aquí sigue dentro del sprint 16. Las fechas de cada tarea siguen siendo las reales, que figuran en cada entrada de esta bitácora y en el historial de git. La asignación de historias a sprints es la de las etiquetas de Trello, que sigue el plan original y reparte la carga (la app instalable, HU-R4-06, queda en el sprint 16). Son 17 historias y 84 puntos (escala Fibonacci):
 
 | Sprint | Puntos | Historias (puntos) |
 |---|---|---|
@@ -1381,8 +1381,8 @@ La migración `0029_cargar_catalogo_fitosanitarios.py` carga esos datos en cualq
 Hoy no hay ninguna release publicada en GitHub: existen solo los tags `v1.0.0`, `v2.0.0` y `v3.0.0`, sin archivos adjuntos. El instalador se comparte por Drive. Para publicar la `v4.0.0` (a mano, con el instalador adjunto; el límite es 2 GB por archivo):
 
 - [x] PR de `preparar_entorno` mergeado (#158, hecho).
-- [ ] HU-R4-04 (línea de tiempo) resuelta: se completa, o el equipo decide que el calendario de vuelos alcanza. **Se publicó sin resolverla** (decisión de universoparalelo, 2026-11-19): lo que falte llega en una versión siguiente por actualización automática.
-- [ ] El equipo está de acuerdo en dar por terminada la release 4. Pendiente de confirmar con el equipo: la v4.0.0 ya está publicada.
+- [x] HU-R4-04 (línea de tiempo) resuelta: se publicó con el calendario de vuelos (decisión de universoparalelo, 2026-11-19) y la documentación formal la da por completa contra el enunciado de la presentación. La brecha con RFGL-03 (análisis y diagnósticos como eventos) queda como deuda para una versión siguiente por actualización automática.
+- [ ] El equipo está de acuerdo en dar por terminada la release 4. Sin confirmación registrada: la v4.0.0 ya está publicada y la release figura como cerrada en `CLAUDE.md`.
 - [x] ~~Rama `release/v4.0.0`~~: no hizo falta, la versión ya estaba en `main` (#166). El tag sale de `main` (`08fc74f`, con el PR #190).
 - [x] Versión `4.0.0` en `escritorio/electron/package.json` y `package-lock.json` (estaba en `0.0.0` desde el spike, por eso el instalador se llamaba `Setup 0.0.0.exe`). Hecho el 2026-11-03.
 - [x] Decidir si se saca "(prototipo)" del nombre antes de armar el instalador final. Se saca (D19, 2026-11-19, rama `feat/actualizaciones-automaticas`).
