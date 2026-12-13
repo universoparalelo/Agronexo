@@ -1,6 +1,6 @@
 # Cola de tareas
 celery==5.7.0
-redis==8.1.0
+redis==8.2.0
 
 # Configuración compartida con app/
 # pydantic==2.10.4 (pin de requirements.api.txt) no tiene wheel para el
