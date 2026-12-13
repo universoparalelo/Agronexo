@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@geoman-io/leaflet-geoman-free": "^2.20.8",
-    "axios": "^1.21.1",
+    "axios": "^1.22.0",
     "geotiff": "^3.0.5",
     "leaflet": "^1.9.4",
     "proj4": "^2.23.0",
@@ -21,8 +21,8 @@
     "react-router-dom": "^7.18.7"
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "^6.3.0",
-    "vite": "^8.4.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.1",
     "vitest": "^5.1.2"
   }
 }
