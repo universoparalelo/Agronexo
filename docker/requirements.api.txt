@@ -1,13 +1,13 @@
 # Web framework
-fastapi==0.165.0
+fastapi==0.165.2
 uvicorn[standard]==0.55.0
 
 # Validación y configuración
 pydantic==2.14.4
-pydantic-settings==2.16.3
+pydantic-settings==2.16.4
 
 # Base de datos
-sqlalchemy==2.1.9
+sqlalchemy==2.1.10
 # greenlet ya no es transitiva implícita de sqlalchemy desde 2.1 (antes se
 # auto-instalaba sin pedirla) — sin este pin, el soporte async rompe con
 # "SQLAlchemy asyncio module requires that the Python 'greenlet' library
@@ -25,7 +25,7 @@ psycopg2-binary==2.9.13
 PyJWT==2.15.1
 # passlib==1.7.4 (sin mantenimiento) se sacó — incompatible con bcrypt>=5,
 # ver app/auth/service.py::hash_password. Se llama a bcrypt directo.
-bcrypt==5.0.0
+bcrypt==5.1.0
 
 # Celery + Redis
 celery==5.7.0
@@ -44,7 +44,7 @@ openpyxl==3.1.5
 
 # Exportación de zonas (GeoJSON / Shapefile) — pyshp es Python puro, sin
 # GDAL/Fiona (ver app/diagnostico/service.py: FastAPI no lleva GIS pesado)
-pyshp==3.1.9
+pyshp==3.1.11
 
 # Uploads
 python-multipart==0.0.34
